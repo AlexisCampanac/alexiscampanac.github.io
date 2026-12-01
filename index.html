@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexis Campanac | Portfolio Réseaux & Télécoms</title>
+  <meta name="description" content="Portfolio d'Alexis Campanac, étudiant en BUT Réseaux et Télécommunications (option Cybersécurité) à l'IUT de Blagnac.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fond animé "réseau" -->
+  <canvas id="network-canvas"></canvas>
+
+  <!-- ===== MENU ===== -->
+  <header class="navbar">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">&lt;AC/&gt;</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+ <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+   <p class="hero-tag">&gt; Bonjour, je suis</p>
+          <h1 class="hero-title">Alexis <span class="gradient-text">CAMPANAC</span></h1>
+   <h2 class="hero-subtitle">
+     <span class="typing" data-words='["Étudiant en Réseaux & Télécoms","Passionné de cybersécurité","Futur alternant infra & cloud"]'>Étudiant en Réseaux &amp; Télécoms</span><span class="cursor">|</span>
+          </h2>
+   <p class="hero-desc">
+     En 3<sup>e</sup> année de BUT Réseaux et Télécommunications (option Cybersécurité) à l'IUT de Blagnac.
+     Je recherche une <strong>alternance</strong> en mastère spécialisé <strong>infrastructures réseaux et cloud</strong> pour la rentrée prochaine.
+   </p>
+   <div class="hero-buttons">
+     <a href="projets.html" class="btn btn-primary">Voir mes projets</a>
+     <a href="Alexis_CAMPANAC_CV.pdf" class="btn btn-outline" download>Télécharger mon CV</a>
+   </div>
+   <div class="hero-socials">
+     <a href="https://github.com/AlexisCampanac" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+     <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+     <a href="mailto:campanac.alexis@orange.fr" aria-label="Email">Email</a>
+          </div>
+ </div>
+
+        <div class="hero-visual">
+   <div class="photo-wrapper">
+     <img src="photo.jpg" alt="Photo d'Alexis Campanac" class="profile-photo"
+   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+     <div class="photo-fallback" style="display:none;">AC</div>
+          </div>
+ </div>
+
+      </div>
+    </section>
+
+    <!-- ===== TERMINAL ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="terminal">
+          <div class="terminal-header">
+     <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+     <span class="terminal-title">alexis@blagnac:~</span>
+          </div>
+   <div class="terminal-body" id="terminal-body">
+     <p><span class="prompt">alexis@blagnac:~$</span> whoami</p>
+     <p class="output">Alexis Campanac, 20 ans, étudiant BUT R&amp;T (option Cybersécurité)</p>
+     <p><span class="prompt">alexis@blagnac:~$</span> cat competences.txt</p>
+            <p class="output">Cisco · VLAN · DNS/DHCP/AD · Linux · VMware · Stormshield · Zabbix</p>
+     <p><span class="prompt">alexis@blagnac:~$</span> cat objectif.txt</p>
+            <p class="output">Alternance en infrastructures réseaux &amp; cloud 🚀</p>
+     <p><span class="prompt">alexis@blagnac:~$</span> <span class="cursor">_</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section class="section">
+      <div class="container">
+ <h2 class="section-title"><span class="section-number">01.</span> À propos de moi</h2>
+        <div class="about-grid">
+          <div class="card">
+     <p>
+       Sociable et curieux de toutes les nouvelles technologies, je suis à l'aise
+       autant en <strong>travail d'équipe</strong> qu'en <strong>autonomie</strong>.
+     </p>
+            <p>
+       Mon objectif : approfondir les compétences techniques acquises en cours
+et les mettre en pratique en entreprise grâce à l'alternance.
+     </p>
+     <p>
+En dehors des réseaux, je joue au <strong>basket</strong> depuis 12 ans (niveau pré-national avec Rodez,
+       aujourd'hui à Blagnac), je fais du <strong>VTT de descente</strong> et je joue à
+       Counter-Strike 2 et Rocket League.
+     </p>
+   </div>
+          <div class="card">
+     <h3>En bref</h3>
+     <ul class="info-list">
+       <li>📍 Blagnac (31)</li>
+<li>🎓 BUT R&amp;T – IUT de Blagnac</li>
+       <li>🛡️ Certifié CSNA (Stormshield)</li>
+       <li>🌍 Anglais B2 · Espagnol A2/B1</li>
+       <li>🚗 Permis B, véhiculé</li>
+       <li>✅ Rigoureux · Motivé · Ponctuel</li>
+     </ul>
+   </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHIFFRES CLÉS ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat card">
+     <span class="counter" data-target="3">3</span>
+     <p>années de BUT R&amp;T</p>
+   </div>
+          <div class="stat card">
+     <span class="counter" data-target="10">10</span>
+     <p>semaines de stage chez Climater</p>
+          </div>
+   <div class="stat card">
+     <span class="counter" data-target="2">2</span>
+     <p>certifications (CSNA, MOOC ANSSI)</p>
+          </div>
+   <div class="stat card">
+     <span class="counter" data-target="12">12</span>
+     <p>ans de basketball en club</p>
+   </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPLORER LE SITE ===== -->
+    <section class="section">
+      <div class="container">
+ <h2 class="section-title"><span class="section-number">02.</span> Explorer</h2>
+        <div class="cards-grid">
+          <a href="parcours.html" class="card card-link">
+     <span class="card-icon">🎓</span>
+     <h3>Parcours</h3>
+     <p>Ma formation à l'IUT de Blagnac et mon stage au service informatique de Climater.</p>
+     <span class="card-arrow">→</span>
+          </a>
+   <a href="competences.html" class="card card-link">
+     <span class="card-icon">🖧</span>
+     <h3>Compétences</h3>
+     <p>Réseaux locaux, systèmes, sécurité des réseaux et télécommunications.</p>
+     <span class="card-arrow">→</span>
+   </a>
+   <a href="projets.html" class="card card-link">
+     <span class="card-icon">💻</span>
+     <h3>Projets</h3>
+     <p>Challenges Root-Me Pro et mise en place d'un réseau d'entreprise complet.</p>
+     <span class="card-arrow">→</span>
+          </a>
+   <a href="contact.html" class="card card-link">
+     <span class="card-icon">✉️</span>
+     <h3>Contact</h3>
+     <p>Une offre d'alternance ? Une question ? Écrivez-moi !</p>
+     <span class="card-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Alexis Campanac · Portfolio BUT Réseaux &amp; Télécommunications</p>
+      <p class="footer-links">
+        <a href="https://github.com/AlexisCampanac" target="_blank" rel="noopener">GitHub</a> ·
+        <a href="mailto:campanac.alexis@orange.fr">campanac.alexis@orange.fr</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="back-to-top" class="back-to-top" aria-label="Remonter en haut">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

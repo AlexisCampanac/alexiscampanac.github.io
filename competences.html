@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences | Alexis Campanac</title>
+  <meta name="description" content="Compétences d'Alexis Campanac : réseaux, systèmes, cybersécurité et télécommunications.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Styles propres à cette page : la page reste lisible même si style.css change -->
+  <style>
+    .cp-wrap { max-width: 1150px; margin: 0 auto; padding: 130px 24px 80px; position: relative; z-index: 1; }
+    .cp-head { text-align: center; margin-bottom: 50px; }
+    .cp-tag { font-family: 'JetBrains Mono', monospace; color: #00e5ff; font-size: .9rem; letter-spacing: 1px; }
+    .cp-head h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: 10px 0 14px; color: #fff; }
+    .cp-head h1 span { background: linear-gradient(90deg, #00e5ff, #7c4dff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .cp-head p { color: #9aa4b8; max-width: 640px; margin: 0 auto; line-height: 1.6; }
+
+    .cp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+    .cp-card {
+      background: rgba(18, 24, 38, .75); border: 1px solid rgba(0, 229, 255, .15);
+      border-radius: 16px; padding: 28px; backdrop-filter: blur(8px);
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+    }
+    .cp-card:hover { transform: translateY(-6px); border-color: rgba(0, 229, 255, .6); box-shadow: 0 10px 40px rgba(0, 229, 255, .12); }
+    .cp-card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .cp-icon {
+      width: 50px; height: 50px; border-radius: 12px; display: grid; place-items: center; font-size: 1.5rem;
+      background: linear-gradient(135deg, rgba(0,229,255,.18), rgba(124,77,255,.18));
+    }
+    .cp-card h2 { font-size: 1.25rem; color: #fff; margin: 0; }
+    .cp-card small { font-family: 'JetBrains Mono', monospace; color: #00e5ff; font-size: .75rem; }
+    .cp-list { list-style: none; padding: 0; margin: 0; }
+    .cp-list li { color: #c9d1e0; padding: 9px 0 9px 26px; position: relative; line-height: 1.5; border-bottom: 1px dashed rgba(255,255,255,.06); }
+    .cp-list li:last-child { border-bottom: none; }
+    .cp-list li::before { content: "▹"; position: absolute; left: 4px; color: #00e5ff; }
+    .cp-list strong { color: #fff; }
+
+    .cp-section-title { font-size: 1.6rem; color: #fff; margin: 70px 0 24px; display: flex; align-items: center; gap: 12px; }
+    .cp-section-title::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, rgba(0,229,255,.5), transparent); }
+
+    .cp-tools { display: flex; flex-wrap: wrap; gap: 12px; }
+    .cp-tool {
+      font-family: 'JetBrains Mono', monospace; font-size: .9rem; color: #e6ebf5;
+      padding: 10px 18px; border-radius: 30px; border: 1px solid rgba(124,77,255,.35);
+      background: rgba(124,77,255,.08); transition: all .25s;
+    }
+    .cp-tool:hover { border-color: #00e5ff; color: #00e5ff; background: rgba(0,229,255,.08); transform: scale(1.05); }
+
+    .cp-certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .cp-cert {
+      display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 14px;
+      background: rgba(18,24,38,.75); border-left: 3px solid #00e5ff;
+    }
+    .cp-cert .cp-icon { flex-shrink: 0; }
+    .cp-cert h3 { color: #fff; margin: 0 0 6px; font-size: 1.05rem; }
+    .cp-cert p { color: #9aa4b8; margin: 0; font-size: .92rem; line-height: 1.5; }
+
+    .cp-lang { margin-bottom: 22px; }
+    .cp-lang-top { display: flex; justify-content: space-between; color: #fff; margin-bottom: 8px; font-weight: 600; }
+    .cp-lang-top span:last-child { font-family: 'JetBrains Mono', monospace; color: #00e5ff; font-weight: 400; }
+    .cp-bar { height: 8px; border-radius: 10px; background: rgba(255,255,255,.08); overflow: hidden; }
+    .cp-bar div { height: 100%; width: 0; border-radius: 10px; background: linear-gradient(90deg, #00e5ff, #7c4dff); transition: width 1.4s ease; }
+    .cp-lang em { display: block; color: #9aa4b8; font-size: .85rem; margin-top: 6px; font-style: normal; }
+
+    .cp-qualities { display: flex; flex-wrap: wrap; gap: 14px; }
+    .cp-quality { flex: 1; min-width: 140px; text-align: center; padding: 22px 12px; border-radius: 14px; background: rgba(18,24,38,.75); border: 1px solid rgba(255,255,255,.07); color: #fff; font-weight: 600; }
+    .cp-quality span { display: block; font-size: 1.8rem; margin-bottom: 8px; }
+
+    .cp-cta { text-align: center; margin-top: 80px; padding: 40px 24px; border-radius: 18px; background: linear-gradient(135deg, rgba(0,229,255,.1), rgba(124,77,255,.1)); border: 1px solid rgba(0,229,255,.2); }
+    .cp-cta h2 { color: #fff; margin: 0 0 12px; }
+    .cp-cta p { color: #9aa4b8; margin: 0 0 24px; }
+    .cp-btn { display: inline-block; padding: 13px 28px; border-radius: 30px; font-weight: 600; text-decoration: none; margin: 6px; transition: transform .25s, box-shadow .25s; }
+    .cp-btn-main { background: linear-gradient(90deg, #00e5ff, #7c4dff); color: #0a0f1a; }
+    .cp-btn-ghost { border: 1px solid #00e5ff; color: #00e5ff; }
+    .cp-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(0,229,255,.25); }
+
+    .cp-reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+    .cp-reveal.cp-visible { opacity: 1; transform: none; }
+
+    @media (max-width: 600px) {
+      .cp-wrap { padding-top: 110px; }
+      .cp-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Fond animé (géré par script.js) -->
+  <canvas id="network-bg"></canvas>
+
+  <!-- ===== MENU ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">&lt;AC/&gt;</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="competences.html" class="active">Compétences</a>
+      <a href="projets.html">Projets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="cp-wrap">
+
+    <!-- ===== EN-TÊTE ===== -->
+    <section class="cp-head cp-reveal">
+      <div class="cp-tag">~/alexis$ cat competences.txt</div>
+      <h1>Mes <span>compétences</span></h1>
+      <p>Ce que j'ai appris en BUT Réseaux &amp; Télécoms (option Cybersécurité), en TP, en projets SAÉ et pendant mon stage chez Climater.</p>
+    </section>
+
+    <!-- ===== DOMAINES ===== -->
+    <section class="cp-grid">
+
+      <article class="cp-card cp-reveal">
+ <div class="cp-card-top">
+          <div class="cp-icon">🌐</div>
+          <div><h2>Réseaux locaux</h2><small>LAN · Cisco · Services</small></div>
+        </div>
+        <ul class="cp-list">
+   <li>Configuration et administration d'un réseau <strong>Windows / Linux</strong></li>
+   <li>Paramétrage et routage de <strong>switchs et routeurs Cisco</strong></li>
+   <li>Déploiement de services réseau : <strong>DNS, DHCP, Active Directory</strong></li>
+   <li>Segmentation <strong>VLAN</strong> et routage inter-VLAN</li>
+        </ul>
+      </article>
+
+      <article class="cp-card cp-reveal">
+ <div class="cp-card-top">
+          <div class="cp-icon">🛡️</div>
+          <div><h2>Sécurité des réseaux</h2><small>Firewall · VPN · Supervision</small></div>
+ </div>
+        <ul class="cp-list">
+   <li>Bases de la cybersécurité : <strong>pare-feu, chiffrement</strong></li>
+          <li>Administration de pare-feux et VPN <strong>Stormshield</strong> (certifié CSNA)</li>
+   <li>Supervision réseau et détection d'anomalies : <strong>Centreon, Zabbix</strong></li>
+   <li>Challenges <strong>Root-Me Pro</strong> : Wireshark, élévation de privilèges Linux, sécurité web, cryptanalyse</li>
+        </ul>
+      </article>
+
+      <article class="cp-card cp-reveal">
+ <div class="cp-card-top">
+          <div class="cp-icon">💻</div>
+          <div><h2>Informatique &amp; systèmes</h2><small>Dev · Virtualisation · Cloud</small></div>
+ </div>
+        <ul class="cp-list">
+   <li>Programmation de base en <strong>langage C</strong></li>
+   <li>Développement web <strong>HTML5 / CSS</strong></li>
+   <li>Virtualisation <strong>VMware</strong> et notions de <strong>cloud</strong></li>
+          <li>Déploiement de postes à distance avec <strong>Endpoint Central</strong> (stage)</li>
+        </ul>
+      </article>
+
+      <article class="cp-card cp-reveal">
+ <div class="cp-card-top">
+          <div class="cp-icon">📡</div>
+          <div><h2>Télécommunications</h2><small>ToIP · Wi-Fi · IoT</small></div>
+        </div>
+        <ul class="cp-list">
+   <li>Configuration de la <strong>téléphonie IP</strong></li>
+          <li>Mise en place de <strong>réseaux Wi-Fi</strong></li>
+   <li>Réseaux <strong>LoRaWAN</strong> (objets connectés longue portée)</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <!-- ===== OUTILS ===== -->
+    <h2 class="cp-section-title cp-reveal">🧰 Outils &amp; technologies</h2>
+    <div class="cp-tools cp-reveal">
+      <span class="cp-tool">Cisco IOS</span>
+      <span class="cp-tool">Packet Tracer</span>
+      <span class="cp-tool">Wireshark</span>
+      <span class="cp-tool">Active Directory</span>
+      <span class="cp-tool">Windows Server</span>
+      <span class="cp-tool">Linux</span>
+      <span class="cp-tool">VMware</span>
+      <span class="cp-tool">Stormshield</span>
+      <span class="cp-tool">Centreon</span>
+      <span class="cp-tool">Zabbix</span>
+      <span class="cp-tool">Endpoint Central</span>
+      <span class="cp-tool">Root-Me</span>
+      <span class="cp-tool">C</span>
+      <span class="cp-tool">HTML5 / CSS</span>
+      <span class="cp-tool">LoRaWAN</span>
+    </div>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <h2 class="cp-section-title cp-reveal">🏅 Certifications</h2>
+    <div class="cp-certs">
+      <div class="cp-cert cp-reveal">
+        <div class="cp-icon">🔥</div>
+        <div>
+          <h3>CSNA – Stormshield</h3>
+   <p>Certified Stormshield Network Administrator : administration de pare-feux et de VPN.</p>
+        </div>
+      </div>
+      <div class="cp-cert cp-reveal">
+ <div class="cp-icon">🇫🇷</div>
+        <div>
+   <h3>MOOC SecNumacadémie – ANSSI</h3>
+   <p>Attestation de suivi du MOOC de l'Agence nationale de la sécurité des systèmes d'information.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== LANGUES & QUALITÉS ===== -->
+    <section class="cp-grid" style="margin-top: 70px;">
+      <article class="cp-card cp-reveal">
+        <div class="cp-card-top">
+   <div class="cp-icon">🗣️</div>
+   <div><h2>Langues</h2><small>Niveaux CECRL</small></div>
+        </div>
+ <div class="cp-lang">
+   <div class="cp-lang-top"><span>Anglais</span><span>B2</span></div>
+   <div class="cp-bar"><div data-width="70%"></div></div>
+   <em>Avec vocabulaire technique</em>
+        </div>
+ <div class="cp-lang">
+   <div class="cp-lang-top"><span>Espagnol</span><span>A2 / B1</span></div>
+   <div class="cp-bar"><div data-width="45%"></div></div>
+ </div>
+      </article>
+
+      <article class="cp-card cp-reveal">
+        <div class="cp-card-top">
+   <div class="cp-icon">⭐</div>
+   <div><h2>Savoir-être</h2><small>Soft skills</small></div>
+        </div>
+ <div class="cp-qualities">
+          <div class="cp-quality"><span>🎯</span>Rigoureux</div>
+   <div class="cp-quality"><span>🚀</span>Motivé</div>
+          <div class="cp-quality"><span>⏱️</span>Ponctuel</div>
+        </div>
+ <ul class="cp-list" style="margin-top: 16px;">
+   <li>À l'aise en <strong>équipe</strong> comme en <strong>autonomie</strong></li>
+   <li>Esprit d'équipe forgé par <strong>12 ans de basket</strong> en club</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===== APPEL À L'ACTION ===== -->
+    <section class="cp-cta cp-reveal">
+      <h2>Envie de voir tout ça en pratique ?</h2>
+      <p>Découvre mes projets ou contacte-moi pour une alternance en infrastructures réseaux &amp; cloud.</p>
+      <a href="projets.html" class="cp-btn cp-btn-main">Voir mes projets</a>
+      <a href="contact.html" class="cp-btn cp-btn-ghost">Me contacter</a>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Alexis Campanac · Étudiant BUT Réseaux &amp; Télécoms</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Animations propres à cette page (fonctionnent même sans script.js) -->
+  <script>
+    (function () {
+      var items = document.querySelectorAll('.cp-reveal');
+      var bars = document.querySelectorAll('.cp-bar div');
+
+      function show(el) {
+ el.classList.add('cp-visible');
+ el.querySelectorAll('.cp-bar div').forEach(function (b) { b.style.width = b.dataset.width; });
+      }
+
+      if ('IntersectionObserver' in window) {
+ var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+     if (e.isIntersecting) { show(e.target); obs.unobserve(e.target); }
+   });
+ }, { threshold: 0.12 });
+        items.forEach(function (el) { obs.observe(el); });
+      } else {
+        items.forEach(show);
+ bars.forEach(function (b) { b.style.width = b.dataset.width; });
+      }
+
+      var y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
