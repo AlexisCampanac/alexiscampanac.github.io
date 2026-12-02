@@ -1,204 +1,512 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alexis Campanac | Portfolio Réseaux & Télécoms</title>
-  <meta name="description" content="Portfolio d'Alexis Campanac, étudiant en BUT Réseaux et Télécommunications (option Cybersécurité) à l'IUT de Blagnac.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alexis Campanac | Portfolio Réseaux & Télécoms</title>
+<meta name="description" content="Portfolio d'Alexis Campanac, étudiant en BUT Réseaux et Télécommunications, option Cybersécurité, à l'IUT de Blagnac.">
+
+<style type="text/css">@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:800;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:600;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}</style>
+<style>
+:root{
+  --bg:#05080f; --bg2:#0a101c; --card:rgba(16,24,40,.72); --border:rgba(0,229,255,.14);
+  --text:#e6edf7; --muted:#8b9bb4; --cyan:#00e5ff; --green:#00ff9d; --red:#ff5f57;
+  --grad:linear-gradient(90deg,var(--cyan),var(--green));
+  --mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;min-height:100vh}
+a{color:inherit;text-decoration:none}
+#bg{position:fixed;inset:0;z-index:-2}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle at 15% 10%,rgba(0,229,255,.08),transparent 40%),radial-gradient(circle at 85% 90%,rgba(0,255,157,.07),transparent 40%)}
+
+/* NAV */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,8,15,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.logo{font-family:var(--mono);font-weight:600;font-size:.95rem}
+.logo span{color:var(--green)}
+.links{display:flex;gap:6px;list-style:none}
+.links a{font-size:.92rem;color:var(--muted);padding:8px 14px;border-radius:8px;transition:.2s;cursor:pointer}
+.links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.links a.active{color:var(--bg);background:var(--grad);font-weight:600}
+.burger{display:none;background:none;border:1px solid var(--border);color:var(--text);font-size:1.3rem;padding:4px 10px;border-radius:8px;cursor:pointer}
+
+/* PAGES : visibles par défaut, le JS n'en cache que si tout marche */
+main{max-width:1150px;margin:auto;padding:110px 22px 60px}
+.js .page{display:none}
+.js .page.active{display:block;animation:fadeUp .5s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.page{margin-bottom:60px}
+
+.page-head{text-align:center;margin-bottom:50px}
+.path{font-family:var(--mono);color:var(--muted);font-size:.9rem}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;line-height:1.15;margin:8px 0 14px}
+h2{font-size:1.5rem;font-weight:800;margin:40px 0 20px;display:flex;align-items:center;gap:14px}
+h2::after{content:"";flex:1;height:1px;background:var(--border)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:620px;margin:auto}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;backdrop-filter:blur(6px);transition:.25s}
+.card:hover{border-color:rgba(0,229,255,.45);transform:translateY(-4px);box-shadow:0 10px 40px -10px rgba(0,229,255,.25)}
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;cursor:pointer;border:none;transition:.2s}
+.btn-main{background:var(--grad);color:var(--bg)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 8px 25px -6px rgba(0,229,255,.6)}
+.btn-ghost{border:1px solid var(--border);color:var(--text);background:transparent}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+
+.tag{display:inline-block;font-family:var(--mono);font-size:.75rem;padding:4px 10px;border-radius:6px;background:rgba(0,229,255,.08);color:var(--cyan);border:1px solid rgba(0,229,255,.2);margin:3px 4px 3px 0}
+.tag.g{background:rgba(0,255,157,.08);color:var(--green);border-color:rgba(0,255,157,.2)}
+
+/* ACCUEIL */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;min-height:70vh}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:var(--green);border:1px solid rgba(0,255,157,.3);background:rgba(0,255,157,.06);padding:6px 14px;border-radius:50px;margin-bottom:18px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.role{font-family:var(--mono);font-size:1.15rem;color:var(--cyan);margin-bottom:18px;min-height:1.8em}
+.role::after{content:"▌";animation:pulse 1s infinite;color:var(--green)}
+.hero p{color:var(--muted);margin-bottom:28px;max-width:540px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.photo-wrap{position:relative;width:200px;height:200px;margin:0 auto 24px}
+.photo-wrap::before{content:"";position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(var(--cyan),var(--green),var(--cyan));animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo,.initials{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid var(--bg)}
+.initials{display:none;align-items:center;justify-content:center;background:var(--bg2);font-size:3.5rem;font-weight:800}
+
+.terminal{background:#0b111d;border:1px solid var(--border);border-radius:12px;overflow:hidden;font-family:var(--mono);font-size:.82rem;box-shadow:0 20px 50px -20px rgba(0,0,0,.8)}
+.term-bar{display:flex;gap:7px;padding:10px 14px;background:#111827;border-bottom:1px solid var(--border)}
+.term-bar i{width:11px;height:11px;border-radius:50%;display:block}
+.term-body{padding:16px;line-height:1.75}
+.p{color:var(--green)} .c{color:var(--cyan)} .m{color:var(--muted)}
+
+.stats{margin-top:50px}
+.stat{text-align:center}
+.stat b{display:block;font-size:2.2rem;font-weight:800}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* PARCOURS */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--cyan),var(--green))}
+.tl-item{position:relative;margin-bottom:22px}
+.tl-item::before{content:"";position:absolute;left:-31px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.date{font-family:var(--mono);font-size:.82rem;color:var(--green)}
+.card h3{font-size:1.15rem;margin:4px 0 6px}
+.place{color:var(--cyan);font-size:.9rem;margin-bottom:10px}
+.card p,.card li{color:var(--muted);font-size:.94rem}
+.card ul{padding-left:18px;margin-top:8px}
+.card li{margin-bottom:4px}
+
+/* COMPETENCES */
+.icon{font-size:1.8rem;margin-bottom:10px}
+.bar{margin:12px 0}
+.bar-label{display:flex;justify-content:space-between;font-size:.88rem;margin-bottom:5px}
+.bar-label span:last-child{color:var(--muted);font-family:var(--mono)}
+.track{height:7px;background:rgba(255,255,255,.06);border-radius:10px;overflow:hidden}
+.fill{height:100%;background:var(--grad);border-radius:10px;animation:grow 1.2s ease}
+@keyframes grow{from{width:0}}
+
+/* PROJETS */
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:30px}
+.filter{font-family:var(--mono);font-size:.85rem;padding:8px 16px;border-radius:8px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:.2s}
+.filter:hover{color:var(--text)}
+.filter.active{background:var(--grad);color:var(--bg);border-color:transparent;font-weight:600}
+.project .head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:6px}
+.project .emoji{font-size:2rem}
+.project.hide{display:none}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--cyan);font-size:.9rem;font-weight:600}
+details ul{margin-top:10px}
+
+/* CONTACT */
+.contact-item{display:flex;align-items:center;gap:16px}
+.contact-item .icon{margin:0;width:50px;height:50px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(0,229,255,.08);font-size:1.4rem;flex-shrink:0}
+.contact-item small{color:var(--muted);display:block;font-size:.8rem}
+form{display:grid;gap:14px}
+input,textarea{width:100%;padding:13px 15px;background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:10px;color:var(--text);font:inherit;transition:.2s}
+input:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,229,255,.12)}
+textarea{min-height:140px;resize:vertical}
+
+footer{text-align:center;padding:30px 20px;border-top:1px solid var(--border);color:var(--muted);font-size:.85rem;font-family:var(--mono)}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;text-align:center;min-height:auto}
+  .hero p{margin-left:auto;margin-right:auto}
+  .actions{justify-content:center}
+  .burger{display:block}
+  .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg2);padding:14px;border-bottom:1px solid var(--border)}
+  .links.open{display:flex}
+  .terminal{text-align:left}
+}
+</style>
 </head>
 <body>
+<canvas id="bg"></canvas>
 
-  <!-- Fond animé "réseau" -->
-  <canvas id="network-canvas"></canvas>
+<header>
+  <nav class="nav">
+    <a class="logo" href="#accueil">alexis<span>@</span>campanac:~$</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <ul class="links" id="links">
+      <li><a href="#accueil" data-page="accueil">Accueil</a></li>
+      <li><a href="#parcours" data-page="parcours">Parcours</a></li>
+      <li><a href="#competences" data-page="competences">Compétences</a></li>
+      <li><a href="#projets" data-page="projets">Projets</a></li>
+      <li><a href="#contact" data-page="contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-  <!-- ===== MENU ===== -->
-  <header class="navbar">
-    <nav class="nav-container">
-      <a href="index.html" class="logo">&lt;AC/&gt;</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
- <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" class="active">Accueil</a></li>
-        <li><a href="parcours.html">Parcours</a></li>
-        <li><a href="competences.html">Compétences</a></li>
-        <li><a href="projets.html">Projets</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<main>
 
-  <main>
-
-    <!-- ===== HERO ===== -->
-    <section class="hero">
-      <div class="container hero-grid">
-
-        <div class="hero-text">
-   <p class="hero-tag">&gt; Bonjour, je suis</p>
-          <h1 class="hero-title">Alexis <span class="gradient-text">CAMPANAC</span></h1>
-   <h2 class="hero-subtitle">
-     <span class="typing" data-words='["Étudiant en Réseaux & Télécoms","Passionné de cybersécurité","Futur alternant infra & cloud"]'>Étudiant en Réseaux &amp; Télécoms</span><span class="cursor">|</span>
-          </h2>
-   <p class="hero-desc">
-     En 3<sup>e</sup> année de BUT Réseaux et Télécommunications (option Cybersécurité) à l'IUT de Blagnac.
-     Je recherche une <strong>alternance</strong> en mastère spécialisé <strong>infrastructures réseaux et cloud</strong> pour la rentrée prochaine.
-   </p>
-   <div class="hero-buttons">
-     <a href="projets.html" class="btn btn-primary">Voir mes projets</a>
-     <a href="Alexis_CAMPANAC_CV.pdf" class="btn btn-outline" download>Télécharger mon CV</a>
-   </div>
-   <div class="hero-socials">
-     <a href="https://github.com/AlexisCampanac" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
-     <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
-     <a href="mailto:campanac.alexis@orange.fr" aria-label="Email">Email</a>
-          </div>
- </div>
-
-        <div class="hero-visual">
-   <div class="photo-wrapper">
-     <img src="photo.jpg" alt="Photo d'Alexis Campanac" class="profile-photo"
-   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-     <div class="photo-fallback" style="display:none;">AC</div>
-          </div>
- </div>
-
+<!-- ========== ACCUEIL ========== -->
+<section class="page" id="accueil">
+  <div class="hero">
+    <div>
+      <div class="status"><span class="dot"></span> Recherche une alternance · Mastère Infra & Cloud</div>
+      <h1>Salut, moi c'est<br><span class="grad">Alexis Campanac</span></h1>
+      <div class="role" id="role">Étudiant en Réseaux & Télécoms</div>
+      <p>20 ans, en 3ᵉ année de BUT Réseaux et Télécommunications, option Cybersécurité, à l'IUT de Blagnac. Curieux de toutes les nouvelles technologies, je veux continuer en mastère spécialisé en infrastructures réseaux et cloud, en alternance.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="#projets">Voir mes projets →</a>
+        <a class="btn btn-ghost" href="Alexis_CAMPANAC_CV.pdf" target="_blank">📄 Mon CV</a>
+        <a class="btn btn-ghost" href="#contact">Me contacter</a>
       </div>
-    </section>
-
-    <!-- ===== TERMINAL ===== -->
-    <section class="section">
-      <div class="container">
-        <div class="terminal">
-          <div class="terminal-header">
-     <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-     <span class="terminal-title">alexis@blagnac:~</span>
-          </div>
-   <div class="terminal-body" id="terminal-body">
-     <p><span class="prompt">alexis@blagnac:~$</span> whoami</p>
-     <p class="output">Alexis Campanac, 20 ans, étudiant BUT R&amp;T (option Cybersécurité)</p>
-     <p><span class="prompt">alexis@blagnac:~$</span> cat competences.txt</p>
-            <p class="output">Cisco · VLAN · DNS/DHCP/AD · Linux · VMware · Stormshield · Zabbix</p>
-     <p><span class="prompt">alexis@blagnac:~$</span> cat objectif.txt</p>
-            <p class="output">Alternance en infrastructures réseaux &amp; cloud 🚀</p>
-     <p><span class="prompt">alexis@blagnac:~$</span> <span class="cursor">_</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== À PROPOS ===== -->
-    <section class="section">
-      <div class="container">
- <h2 class="section-title"><span class="section-number">01.</span> À propos de moi</h2>
-        <div class="about-grid">
-          <div class="card">
-     <p>
-       Sociable et curieux de toutes les nouvelles technologies, je suis à l'aise
-       autant en <strong>travail d'équipe</strong> qu'en <strong>autonomie</strong>.
-     </p>
-            <p>
-       Mon objectif : approfondir les compétences techniques acquises en cours
-et les mettre en pratique en entreprise grâce à l'alternance.
-     </p>
-     <p>
-En dehors des réseaux, je joue au <strong>basket</strong> depuis 12 ans (niveau pré-national avec Rodez,
-       aujourd'hui à Blagnac), je fais du <strong>VTT de descente</strong> et je joue à
-       Counter-Strike 2 et Rocket League.
-     </p>
-   </div>
-          <div class="card">
-     <h3>En bref</h3>
-     <ul class="info-list">
-       <li>📍 Blagnac (31)</li>
-<li>🎓 BUT R&amp;T – IUT de Blagnac</li>
-       <li>🛡️ Certifié CSNA (Stormshield)</li>
-       <li>🌍 Anglais B2 · Espagnol A2/B1</li>
-       <li>🚗 Permis B, véhiculé</li>
-       <li>✅ Rigoureux · Motivé · Ponctuel</li>
-     </ul>
-   </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== CHIFFRES CLÉS ===== -->
-    <section class="section">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat card">
-     <span class="counter" data-target="3">3</span>
-     <p>années de BUT R&amp;T</p>
-   </div>
-          <div class="stat card">
-     <span class="counter" data-target="10">10</span>
-     <p>semaines de stage chez Climater</p>
-          </div>
-   <div class="stat card">
-     <span class="counter" data-target="2">2</span>
-     <p>certifications (CSNA, MOOC ANSSI)</p>
-          </div>
-   <div class="stat card">
-     <span class="counter" data-target="12">12</span>
-     <p>ans de basketball en club</p>
-   </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== EXPLORER LE SITE ===== -->
-    <section class="section">
-      <div class="container">
- <h2 class="section-title"><span class="section-number">02.</span> Explorer</h2>
-        <div class="cards-grid">
-          <a href="parcours.html" class="card card-link">
-     <span class="card-icon">🎓</span>
-     <h3>Parcours</h3>
-     <p>Ma formation à l'IUT de Blagnac et mon stage au service informatique de Climater.</p>
-     <span class="card-arrow">→</span>
-          </a>
-   <a href="competences.html" class="card card-link">
-     <span class="card-icon">🖧</span>
-     <h3>Compétences</h3>
-     <p>Réseaux locaux, systèmes, sécurité des réseaux et télécommunications.</p>
-     <span class="card-arrow">→</span>
-   </a>
-   <a href="projets.html" class="card card-link">
-     <span class="card-icon">💻</span>
-     <h3>Projets</h3>
-     <p>Challenges Root-Me Pro et mise en place d'un réseau d'entreprise complet.</p>
-     <span class="card-arrow">→</span>
-          </a>
-   <a href="contact.html" class="card card-link">
-     <span class="card-icon">✉️</span>
-     <h3>Contact</h3>
-     <p>Une offre d'alternance ? Une question ? Écrivez-moi !</p>
-     <span class="card-arrow">→</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 Alexis Campanac · Portfolio BUT Réseaux &amp; Télécommunications</p>
-      <p class="footer-links">
-        <a href="https://github.com/AlexisCampanac" target="_blank" rel="noopener">GitHub</a> ·
-        <a href="mailto:campanac.alexis@orange.fr">campanac.alexis@orange.fr</a>
-      </p>
     </div>
-  </footer>
+    <div>
+      <div class="photo-wrap">
+ <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="8a447252ee08ab853c44ca87-|49"></script><img class="photo" src="photo.jpg" alt="Photo d'Alexis Campanac" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="initials grad">AC</div>
+      </div>
+      <div class="terminal">
+        <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+        <div class="term-body">
+   <div><span class="p">alexis@iut:~$</span> whoami</div>
+          <div class="m">Alexis Campanac · BUT R&T option Cyber</div>
+   <div><span class="p">alexis@iut:~$</span> cat skills.txt</div>
+   <div class="c">Cisco · VLAN · Linux · Windows Server · Stormshield</div>
+   <div><span class="p">alexis@iut:~$</span> ping alternance</div>
+   <div class="m">64 bytes from recruteur: status=<span class="p">disponible</span></div>
+   <div><span class="p">alexis@iut:~$</span> <span class="role" style="font-size:.82rem"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-  <!-- Bouton retour en haut -->
-  <button id="back-to-top" class="back-to-top" aria-label="Remonter en haut">↑</button>
+  <div class="grid g4 stats">
+    <div class="card stat"><b class="grad">3ᵉ</b><span>année de BUT R&T</span></div>
+    <div class="card stat"><b class="grad">CSNA</b><span>Certifié Stormshield</span></div>
+    <div class="card stat"><b class="grad">10 sem.</b><span>de stage chez Climater</span></div>
+    <div class="card stat"><b class="grad">12 ans</b><span>de basket en club</span></div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
-</body>
+<!-- ========== PARCOURS ========== -->
+<section class="page" id="parcours">
+  <div class="page-head">
+    <div class="path">~/alexis/parcours</div>
+    <h1>Mon <span class="grad">parcours</span></h1>
+    <p class="lead">Du bac STI2D option SIN jusqu'au BUT Réseaux & Télécoms option Cybersécurité.</p>
+  </div>
+
+  <h2>Formation</h2>
+  <div class="timeline">
+    <div class="tl-item card">
+      <div class="date">Rentrée 2027 · objectif</div>
+      <h3>Mastère spécialisé Infrastructures réseaux & Cloud</h3>
+      <div class="place">En alternance</div>
+      <p>Approfondir mes compétences techniques et les appliquer en entreprise.</p>
+    </div>
+    <div class="tl-item card">
+      <div class="date">2024 → en cours</div>
+      <h3>BUT Réseaux et Télécommunications, option Cybersécurité</h3>
+      <div class="place">IUT de Blagnac (31)</div>
+      <p>Actuellement en 3ᵉ année. DUT obtenu en 2ᵉ année.</p>
+    </div>
+    <div class="tl-item card">
+      <div class="date">2024</div>
+      <h3>Baccalauréat STI2D, option SIN</h3>
+      <div class="place">Lycée Louis Querbes, Rodez (12)</div>
+      <p>Systèmes d'Information et Numérique : mes premiers pas en informatique et en réseaux.</p>
+    </div>
+  </div>
+
+  <h2>Expérience professionnelle</h2>
+  <div class="timeline">
+    <div class="tl-item card">
+      <div class="date">7 avril → 12 juin 2026</div>
+      <h3>Stage de 2ᵉ année · Service informatique</h3>
+      <div class="place">Groupe Climater, Toulouse</div>
+      <ul>
+        <li>Paramétrage de <b>ManageEngine Endpoint Central</b></li>
+        <li>Déploiement de PC neufs à distance</li>
+ <li>Travail au sein d'une équipe informatique en entreprise</li>
+      </ul>
+      <div style="margin-top:10px"><span class="tag">Endpoint Central</span><span class="tag">Déploiement</span><span class="tag">Support IT</span></div>
+    </div>
+  </div>
+
+  <h2>Centres d'intérêt</h2>
+  <div class="grid g3">
+    <div class="card"><div class="icon">🏀</div><h3>Basketball</h3><p>12 ans en club. Niveau pré-national avec Rodez, aujourd'hui au club de Blagnac.</p></div>
+    <div class="card"><div class="icon">🚵</div><h3>VTT de descente</h3><p>Pratique de la DH en amateur.</p></div>
+    <div class="card"><div class="icon">🎮</div><h3>Jeux vidéo</h3><p>Counter-Strike 2, Rocket League.</p></div>
+  </div>
+</section>
+
+<!-- ========== COMPETENCES ========== -->
+<section class="page" id="competences">
+  <div class="page-head">
+    <div class="path">~/alexis/competences</div>
+    <h1>Mes <span class="grad">compétences</span></h1>
+    <p class="lead">Ce que j'ai appris en cours, en TP et en stage.</p>
+  </div>
+
+  <div class="grid g2">
+    <div class="card">
+      <div class="icon">🌐</div><h3>Réseaux locaux</h3>
+      <ul>
+        <li>Administration d'un réseau Windows / Linux</li>
+        <li>Configuration et routage de switchs et routeurs Cisco</li>
+        <li>Services réseau : DNS, DHCP, Active Directory</li>
+        <li>Segmentation VLAN, routage inter-VLAN</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">🛡️</div><h3>Sécurité des réseaux</h3>
+      <ul>
+ <li>Bases en cybersécurité : pare-feu, chiffrement</li>
+        <li>Certifié <b>CSNA Stormshield</b> : pare-feux, VPN</li>
+ <li>Supervision et détection d'anomalies (Centreon, Zabbix)</li>
+        <li>Attestation du MOOC SecNumacadémie de l'ANSSI</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">💻</div><h3>Informatique</h3>
+      <ul>
+        <li>Programmation de base : langage C, HTML5 / CSS</li>
+ <li>Virtualisation VMware et cloud</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">📡</div><h3>Télécommunications</h3>
+      <ul>
+        <li>Téléphonie IP</li>
+        <li>Réseaux Wi-Fi</li>
+ <li>Réseaux LoRaWAN</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Outils</h2>
+  <div class="card">
+    <span class="tag">Cisco IOS</span><span class="tag">Packet Tracer</span><span class="tag">Wireshark</span><span class="tag">Linux</span><span class="tag">Windows Server</span><span class="tag">Active Directory</span><span class="tag">VMware</span><span class="tag g">Stormshield</span><span class="tag g">Centreon</span><span class="tag g">Zabbix</span><span class="tag g">Endpoint Central</span><span class="tag">C</span><span class="tag">HTML / CSS</span>
+  </div>
+
+  <h2>Langues & qualités</h2>
+  <div class="grid g2">
+    <div class="card">
+      <div class="bar"><div class="bar-label"><span>🇬🇧 Anglais (avec vocabulaire technique)</span><span>B2</span></div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+      <div class="bar"><div class="bar-label"><span>🇪🇸 Espagnol</span><span>A2/B1</span></div><div class="track"><div class="fill" style="width:45%"></div></div></div>
+    </div>
+    <div class="card">
+      <span class="tag g">Rigoureux</span><span class="tag g">Motivé</span><span class="tag g">Ponctuel</span><span class="tag g">Sociable</span><span class="tag g">Autonome</span><span class="tag g">Esprit d'équipe</span>
+      <p style="margin-top:12px">🚗 Permis B et véhicule personnel</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJETS ========== -->
+<section class="page" id="projets">
+  <div class="page-head">
+    <div class="path">~/alexis/projets</div>
+    <h1>Mes <span class="grad">projets</span></h1>
+    <p class="lead">Projets universitaires (SAÉ), stage et projets perso.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">Tous</button>
+    <button class="filter" data-filter="cyber">Cybersécurité</button>
+    <button class="filter" data-filter="reseau">Réseaux</button>
+    <button class="filter" data-filter="pro">Entreprise</button>
+    <button class="filter" data-filter="web">Web</button>
+  </div>
+
+  <div class="grid g2">
+    <div class="card project" data-cat="cyber">
+      <div class="head"><span class="emoji">🏴‍☠️</span><span class="tag">SAÉ</span></div>
+      <h3>Challenges Root-Me Pro</h3>
+      <p>SAÉ réalisée sur la plateforme Root-Me Pro avec l'IUT de Blagnac : résolution de challenges techniques variés.</p>
+      <details><summary>Voir le détail</summary>
+ <ul><li>Analyse de captures réseau avec Wireshark</li><li>Élévation de privilèges sous Linux</li><li>Sécurité web</li><li>Cryptanalyse et cracking</li></ul>
+      </details>
+      <div style="margin-top:12px"><span class="tag">Wireshark</span><span class="tag">Linux</span><span class="tag">Crypto</span></div>
+    </div>
+
+    <div class="card project" data-cat="reseau">
+      <div class="head"><span class="emoji">🏢</span><span class="tag">SAÉ</span></div>
+      <h3>Mise en place d'un réseau d'entreprise</h3>
+      <p>Conception d'un réseau d'entreprise complet, avec une maquette fonctionnelle réalisée en TP.</p>
+      <details><summary>Voir le détail</summary>
+        <ul><li>Création de VLANs pour gérer les accès de chacun</li><li>Interconnexion de réseaux</li><li>Routage Cisco, switchs et routeurs</li><li>Projet complet réalisé sur Packet Tracer</li></ul>
+      </details>
+      <div style="margin-top:12px"><span class="tag">Cisco</span><span class="tag">VLAN</span><span class="tag">Packet Tracer</span></div>
+    </div>
+
+    <div class="card project" data-cat="pro">
+      <div class="head"><span class="emoji">🖥️</span><span class="tag g">Stage</span></div>
+      <h3>Déploiement de PC à distance · Climater</h3>
+      <p>Stage de 2ᵉ année au service informatique du groupe Climater (Toulouse), d'avril à juin 2026.</p>
+      <details><summary>Voir le détail</summary>
+        <ul><li>Paramétrage de ManageEngine Endpoint Central</li><li>Préparation et déploiement de PC neufs à distance</li></ul>
+      </details>
+      <div style="margin-top:12px"><span class="tag">Endpoint Central</span><span class="tag">Déploiement</span></div>
+    </div>
+
+    <div class="card project" data-cat="web">
+      <div class="head"><span class="emoji">🚀</span><span class="tag g">Perso</span></div>
+      <h3>Ce portfolio</h3>
+      <p>Site en HTML, CSS et JavaScript, hébergé gratuitement sur GitHub Pages.</p>
+      <details><summary>Voir le détail</summary>
+        <ul><li>Design responsive (PC et mobile)</li><li>Fond « réseau » animé en canvas</li><li>Déploiement via GitHub Pages</li></ul>
+      </details>
+      <div style="margin-top:12px"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">GitHub</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="page" id="contact">
+  <div class="page-head">
+    <div class="path">~/alexis/contact</div>
+    <h1>Me <span class="grad">contacter</span></h1>
+    <p class="lead">Je recherche une alternance en infrastructures réseaux et cloud pour la rentrée 2027. N'hésitez pas à m'écrire !</p>
+  </div>
+
+  <div class="grid g2">
+    <div class="grid" style="align-content:start">
+      <a class="card contact-item" href="/cdn-cgi/l/email-protection#ddbebcb0adbcb3bcbef3bcb1b8a5b4ae9db2afbcb3bab8f3bbaf"><div class="icon">✉️</div><div><small>Email</small><span class="__cf_email__" data-cfemail="84e7e5e9f4e5eae5e7aae5e8e1fcedf7c4ebf6e5eae3e1aae2f6">[email&#160;protected]</span></div></a>
+      <a class="card contact-item" href="https://github.com/AlexisCampanac" target="_blank"><div class="icon">🐙</div><div><small>GitHub</small>github.com/AlexisCampanac</div></a>
+      <a class="card contact-item" href="#" target="_blank"><div class="icon">💼</div><div><small>LinkedIn</small>Mon profil LinkedIn</div></a>
+      <div class="card contact-item"><div class="icon">📍</div><div><small>Localisation</small>Blagnac (31) · Permis B</div></div>
+    </div>
+
+    <form class="card" id="form">
+      <h3>Envoyer un message</h3>
+      <input id="f-name" placeholder="Votre nom" required>
+      <input id="f-mail" type="email" placeholder="Votre email" required>
+      <textarea id="f-msg" placeholder="Votre message..." required></textarea>
+      <button class="btn btn-main" type="submit">Envoyer →</button>
+      <small style="color:var(--muted)">Le bouton ouvre votre messagerie avec le message pré-rempli.</small>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>© <span id="year">2026</span> Alexis Campanac · <span style="color:var(--green)">status: online</span></footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="8a447252ee08ab853c44ca87-text/javascript">
+/* Tout est protégé : si une partie plante, le contenu reste visible */
+try {
+  const pages = [...document.querySelectorAll('.page')];
+  const navLinks = [...document.querySelectorAll('.links a')];
+  const ids = pages.map(p => p.id);
+
+  function show(id){
+    if(!ids.includes(id)) id = 'accueil';
+    pages.forEach(p => p.classList.toggle('active', p.id === id));
+    navLinks.forEach(a => a.classList.toggle('active', a.dataset.page === id));
+    document.getElementById('links').classList.remove('open');
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+  show(location.hash.slice(1));
+  document.documentElement.classList.add('js');
+
+  document.getElementById('burger').onclick = () =>
+    document.getElementById('links').classList.toggle('open');
+} catch(e){ console.error(e); }
+
+/* Texte qui s'écrit tout seul */
+try {
+  const words = ['Étudiant en Réseaux & Télécoms','Option Cybersécurité','Certifié Stormshield CSNA','Futur alternant Infra & Cloud'];
+  const els = document.querySelectorAll('.role');
+  let w = 0, c = 0, del = false;
+  (function type(){
+    const word = words[w];
+    c += del ? -1 : 1;
+    els.forEach(el => el.textContent = word.slice(0,c));
+    let t = del ? 40 : 80;
+    if(!del && c === word.length){ del = true; t = 1800; }
+    else if(del && c === 0){ del = false; w = (w+1) % words.length; t = 300; }
+    setTimeout(type, t);
+  })();
+} catch(e){ console.error(e); }
+
+/* Filtres projets */
+try {
+  document.querySelectorAll('.filter').forEach(btn => btn.onclick = () => {
+    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.project').forEach(p =>
+      p.classList.toggle('hide', f !== 'all' && p.dataset.cat !== f));
+  });
+} catch(e){ console.error(e); }
+
+/* Formulaire -> mailto */
+try {
+  document.getElementById('form').onsubmit = e => {
+    e.preventDefault();
+    const n = document.getElementById('f-name').value;
+    const m = document.getElementById('f-mail').value;
+    const t = document.getElementById('f-msg').value;
+    location.href = 'mailto:campanac.alexis@orange.fr?subject=' +
+      encodeURIComponent('Contact portfolio – ' + n) +
+      '&body=' + encodeURIComponent(t + '\n\n' + n + ' (' + m + ')');
+  };
+  document.getElementById('year').textContent = new Date().getFullYear();
+} catch(e){ console.error(e); }
+
+/* Fond animé "réseau" */
+try {
+  const cv = document.getElementById('bg'), ctx = cv.getContext('2d');
+  let W, H, nodes = [];
+  function resize(){
+    W = cv.width = innerWidth; H = cv.height = innerHeight;
+    const n = Math.min(80, Math.floor(W*H/18000));
+    nodes = Array.from({length:n}, () => ({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.4, vy:(Math.random()-.5)*.4}));
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(const a of nodes){
+      a.x += a.vx; a.y += a.vy;
+      if(a.x<0||a.x>W) a.vx *= -1;
+      if(a.y<0||a.y>H) a.vy *= -1;
+    }
+    for(let i=0;i<nodes.length;i++){
+      for(let j=i+1;j<nodes.length;j++){
+        const a=nodes[i], b=nodes[j], d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<140){
+   ctx.strokeStyle = 'rgba(0,229,255,' + (1-d/140)*.18 + ')';
+   ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+        }
+      }
+      ctx.fillStyle = 'rgba(0,255,157,.6)';
+      ctx.beginPath(); ctx.arc(nodes[i].x,nodes[i].y,1.8,0,Math.PI*2); ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  addEventListener('resize', resize);
+  resize(); draw();
+} catch(e){ console.error(e); }
+</script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="8a447252ee08ab853c44ca87-|49" defer></script></body>
 </html>
